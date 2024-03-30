@@ -1,0 +1,2 @@
+Welcome to the one_more-exercise wiki!
+This project is part of my learning in GitHub, learning about Git, what it is, how to use it. I'm very happy to have started learning about this AMAZING ecosystem. Let's use those servers:))))
